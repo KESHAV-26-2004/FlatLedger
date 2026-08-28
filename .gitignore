@@ -1,0 +1,107 @@
+# =========================================================
+# FLUTTER / DART GENERATED FILES
+# =========================================================
+
+.dart_tool/
+build/
+.pub/
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# =========================================================
+# IDE / EDITOR
+# =========================================================
+
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# =========================================================
+# FLUTTER GENERATED PLATFORM FILES
+# =========================================================
+
+**/Flutter/ephemeral/
+**/Flutter/Generated.xcconfig
+**/Flutter/flutter_export_environment.sh
+**/GeneratedPluginRegistrant.*
+
+# =========================================================
+# PLATFORM FOLDERS
+# 
+# Public repository is NOT a runnable Flutter package.
+# These are intentionally excluded.
+# =========================================================
+
+android/
+ios/
+web/
+windows/
+macos/
+linux/
+
+# =========================================================
+# FIREBASE / PRIVATE PROJECT CONFIGURATION
+# =========================================================
+
+firebase.json
+firestore.rules
+lib/firebase_options.dart
+
+# Firebase generated configuration
+google-services.json
+GoogleService-Info.plist
+
+# =========================================================
+# FIREBASE / GOOGLE CREDENTIALS
+# =========================================================
+
+service-account*.json
+firebase-adminsdk-*.json
+credentials*.json
+*-credentials.json
+
+# =========================================================
+# SECRETS / ENVIRONMENT VARIABLES
+# =========================================================
+
+.env
+.env.*
+*.pem
+*.p12
+*.pfx
+
+# =========================================================
+# ANDROID SIGNING
+# =========================================================
+
+*.jks
+*.keystore
+key.properties
+
+# =========================================================
+# LOGS / TEMPORARY FILES
+# =========================================================
+
+*.log
+*.pyc
+*.swp
+.DS_Store
+
+# =========================================================
+# PROJECT-SPECIFIC PRIVATE / GENERATED CONTENT
+# =========================================================
+
+project_structure/
+output/
+test/
+
+# =========================================================
+# OTHER LOCAL / GENERATED FILES
+# =========================================================
+
+*.tmp
+*.temp
+*.bak
