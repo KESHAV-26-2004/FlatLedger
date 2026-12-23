@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="494" viewBox="0 0 1100 494" role="img" aria-labelledby="title desc">
+<title id="title">One grocery bill, three flatmates</title><desc id="desc">Riya pays ₹900. Each share is ₹300. Aarav records a ₹200 payment to Riya, leaving him ₹100 due and Keshav ₹300 due.</desc>
+<rect x="1" y="1" width="1098" height="492" rx="24" fill="#0e1823" stroke="#33465a"/>
+<text x="37" y="48" fill="#5de3ce" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start">FLATLEDGER    /    02    EXPENSE SPLIT</text>
+<text x="36" y="94" fill="#f4f8fc" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start">One grocery bill, three flatmates</text>
+<rect x="36" y="126" width="1028" height="92" rx="16" fill="#153337" stroke="#24524f"/>
+<text x="62" y="165" fill="#f4f8fc" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="start">Riya pays ₹900</text>
+<text x="62" y="195" fill="#5de3ce" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Equal split</text>
+<rect x="363" y="145" width="217" height="54" rx="9" fill="#214c4c" stroke="none"/>
+<text x="471" y="180" fill="#5de3ce" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle">Riya   ₹300</text>
+<rect x="587" y="145" width="217" height="54" rx="9" fill="#383755" stroke="none"/>
+<text x="695" y="180" fill="#b6abff" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle">Aarav   ₹300</text>
+<rect x="811" y="145" width="217" height="54" rx="9" fill="#493b30" stroke="none"/>
+<text x="919" y="180" fill="#ffc478" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle">Keshav   ₹300</text>
+<text x="62" y="266" fill="#b5c7d6" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start">Flatmate</text>
+<text x="403" y="266" fill="#b5c7d6" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle">Owes Riya</text>
+<text x="693" y="266" fill="#b5c7d6" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle">Payment recorded</text>
+<text x="962" y="266" fill="#b5c7d6" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle">Still due</text>
+<path d="M38 286H1062" fill="none" stroke="#33465a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="62" y="326" fill="#f4f8fc" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">Aarav</text>
+<text x="403" y="326" fill="#f4f8fc" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">₹300</text>
+<text x="693" y="326" fill="#f4f8fc" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">₹200</text>
+<text x="962" y="326" fill="#5de3ce" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">₹100</text>
+<text x="541" y="326" fill="#b5c7d6" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle">−</text>
+<text x="831" y="326" fill="#b5c7d6" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle">=</text>
+<path d="M38 348H1062" fill="none" stroke="#33465a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="62" y="388" fill="#f4f8fc" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">Keshav</text>
+<text x="403" y="388" fill="#f4f8fc" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">₹300</text>
+<text x="693" y="388" fill="#f4f8fc" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">₹0</text>
+<text x="962" y="388" fill="#5de3ce" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">₹300</text>
+<text x="541" y="388" fill="#b5c7d6" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle">−</text>
+<text x="831" y="388" fill="#b5c7d6" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle">=</text>
+<path d="M38 412H1062" fill="none" stroke="#33465a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="62" y="460" fill="#b5c7d6" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">Riya’s own share creates no debt.</text>
+<text x="1037" y="460" fill="#5de3ce" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="end">₹400 left to collect</text>
+</svg>

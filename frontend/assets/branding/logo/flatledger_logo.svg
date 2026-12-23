@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="230" viewBox="0 0 950 230">
+<defs><linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+  <stop offset="0%" stop-color="#7EEAD8"/>
+  <stop offset="100%" stop-color="#4FD1C5"/>
+</linearGradient></defs>
+<rect width="100%" height="100%" fill="#0F1419"/>
+<g transform="translate(20.00,20.00) scale(1.66667)"><path d="M11,0 L75,0 A11,11 0 0 1 75,22 L22,22 L22,41 L67,41 L67,94 L91,94 A11,11 0 0 1 91,114 L56,114 A11,11 0 0 1 45,103 L45,63 L22,63 L22,103 A11,11 0 0 1 0,103 L0,11 A11,11 0 0 1 11,0 Z" fill="url(#tealGrad)"/></g>
+<text x="232.00" y="164.68" font-family="Inter" font-weight="800" font-size="138"><tspan fill="#F7FAFC">Flat</tspan><tspan fill="#4FD1C5">Ledger</tspan></text>
+</svg>

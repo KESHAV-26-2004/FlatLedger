@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="482" viewBox="0 0 1100 482" role="img" aria-labelledby="title desc">
+<title id="title">How a request reaches the ledger</title><desc id="desc">Flutter uses Firebase Authentication. The Cloud Run API verifies access and writes ledger changes in a Firestore transaction.</desc>
+<rect x="1" y="1" width="1098" height="480" rx="24" fill="#0e1823" stroke="#33465a"/>
+<text x="37" y="48" fill="#5de3ce" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start">FLATLEDGER    /    01    SYSTEM ARCHITECTURE</text>
+<text x="36" y="94" fill="#f4f8fc" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start">How a request reaches the ledger</text>
+<rect x="35" y="130" width="296" height="243" rx="18" fill="#182635" stroke="#33465a"/>
+<text x="183" y="170" fill="#5de3ce" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">CLIENT</text>
+<text x="183" y="210" fill="#f4f8fc" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">Flutter + Riverpod</text>
+<path d="M62 231h242" fill="none" stroke="#33465a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="183" y="266" fill="#b5c7d6" font-family="Arial, sans-serif" font-size="19.5" font-weight="400" text-anchor="middle">Android APK and web PWA</text>
+<text x="183" y="302" fill="#b5c7d6" font-family="Arial, sans-serif" font-size="19.5" font-weight="400" text-anchor="middle">Firebase Hosting for web</text>
+<text x="183" y="338" fill="#b5c7d6" font-family="Arial, sans-serif" font-size="19.5" font-weight="400" text-anchor="middle">Firebase Auth ID token</text>
+<rect x="402" y="130" width="296" height="243" rx="18" fill="#182635" stroke="#33465a"/>
+<text x="550" y="170" fill="#b6abff" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">API</text>
+<text x="550" y="210" fill="#f4f8fc" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">Cloud Run</text>
+<path d="M429 231h242" fill="none" stroke="#33465a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="550" y="266" fill="#b5c7d6" font-family="Arial, sans-serif" font-size="19.5" font-weight="400" text-anchor="middle">Node.js, Express, TypeScript</text>
+<text x="550" y="302" fill="#b5c7d6" font-family="Arial, sans-serif" font-size="19.5" font-weight="400" text-anchor="middle">Verify token and villa role</text>
+<text x="550" y="338" fill="#b5c7d6" font-family="Arial, sans-serif" font-size="19.5" font-weight="400" text-anchor="middle">Validate amounts and splits</text>
+<rect x="769" y="130" width="296" height="243" rx="18" fill="#182635" stroke="#33465a"/>
+<text x="917" y="170" fill="#ffc478" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">DATA</text>
+<text x="917" y="210" fill="#f4f8fc" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">Cloud Firestore</text>
+<path d="M796 231h242" fill="none" stroke="#33465a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="917" y="266" fill="#b5c7d6" font-family="Arial, sans-serif" font-size="19.5" font-weight="400" text-anchor="middle">Expenses and split amounts</text>
+<text x="917" y="302" fill="#b5c7d6" font-family="Arial, sans-serif" font-size="19.5" font-weight="400" text-anchor="middle">Obligations and payments</text>
+<text x="917" y="338" fill="#b5c7d6" font-family="Arial, sans-serif" font-size="19.5" font-weight="400" text-anchor="middle">Activity and request keys</text>
+<path d="M342 243H391" fill="none" stroke="#5de3ce" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M381 236L391 243l-10 7" fill="none" stroke="#5de3ce" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M709 243H758" fill="none" stroke="#b6abff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M748 236L758 243l-10 7" fill="none" stroke="#b6abff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M550 374v53H491 M250 427H183v-52m-7 10 7-10 7 10" fill="none" stroke="#5de3ce" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="370" y="434" fill="#5de3ce" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">Update local view</text>
+<path d="M917 374v53H851 M640 427H593v-52m-7 10 7-10 7 10" fill="none" stroke="#b6abff" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="745" y="434" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#b6abff">Commit result</text>
+</svg>

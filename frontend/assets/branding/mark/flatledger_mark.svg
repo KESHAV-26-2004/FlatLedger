@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+  <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#7EEAD8"/>
+    <stop offset="100%" stop-color="#4FD1C5"/>
+  </linearGradient>
+</defs>
+<rect x="0" y="0" width="1024" height="1024" rx="228.35" ry="228.35" fill="#0F1419"/>
+<g transform="translate(269.204,240.640) scale(4.76070)"><path d="M11,0 L75,0 A11,11 0 0 1 75,22 L22,22 L22,41 L67,41 L67,94 L91,94 A11,11 0 0 1 91,114 L56,114 A11,11 0 0 1 45,103 L45,63 L22,63 L22,103 A11,11 0 0 1 0,103 L0,11 A11,11 0 0 1 11,0 Z" fill="url(#tealGrad)"/></g>
+</svg>

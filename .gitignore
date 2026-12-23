@@ -1,0 +1,13 @@
+.DS_Store
+.dart_tool/
+.idea/
+*.iml
+**/build/
+**/ephemeral/
+node_modules/
+.env
+*.jks
+*.keystore
+key.properties
+google-services.json
+GoogleService-Info.plist

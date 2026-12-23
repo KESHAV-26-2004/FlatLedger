@@ -1,0 +1,685 @@
+FLATLEDGER MODEL REFERENCE
+==========================
+
+Purpose:
+This document explains every model used in FlatLedger.
+
+Architecture Principle:
+-----------------------
+
+User identity is separate from villa relationship.
+
+User
+ |
+ | belongs through
+ |
+Membership
+ |
+ |
+Villa
+
+
+Financial source of truth:
+
+Expense
+    +
+Obligation
+    +
+Payment
+    =
+Calculated Balance
+
+
+Balance is never stored as the main truth.
+
+
+==================================================
+1. USER MODEL
+==================================================
+
+File:
+models/user_model.dart
+
+
+Purpose:
+Stores authenticated user profile information.
+
+A user can belong to multiple villas.
+
+Example:
+
+User:
+Keshav
+
+Villa A:
+Owner
+
+Villa B:
+Member
+
+
+Fields:
+
+id
+- Firebase user id
+
+name
+- Display name
+
+email
+- Account email
+
+photoUrl
+- Profile image
+
+active
+- Account status
+
+createdAt
+- Account creation time
+
+
+Firestore:
+
+users
+ |
+ └── userId
+       |
+       ├── name
+       ├── email
+       ├── photoUrl
+       ├── active
+       └── createdAt
+
+
+
+==================================================
+2. VILLA MODEL
+==================================================
+
+File:
+models/villa_model.dart
+
+
+Purpose:
+Represents a flat/villa/group where expenses are managed.
+
+
+Fields:
+
+id
+- Villa document id
+
+name
+- Villa name
+
+address
+- Location
+
+ownerId
+- Initial owner user id
+
+active
+- Villa status
+
+createdAt
+- Creation date
+
+
+Firestore:
+
+villas
+ |
+ └── villaId
+       |
+       ├── name
+       ├── address
+       ├── ownerId
+       ├── active
+       └── createdAt
+
+
+
+==================================================
+3. MEMBERSHIP MODEL
+==================================================
+
+File:
+models/membership_model.dart
+
+
+Purpose:
+Connects users with villas.
+
+Role belongs here.
+
+NOT inside UserModel.
+
+
+Example:
+
+Keshav
+
+Green Villa:
+Owner
+
+Blue Villa:
+Member
+
+
+Fields:
+
+id
+- Membership id
+
+userId
+- User reference
+
+villaId
+- Villa reference
+
+role
+- owner/admin/accountant/member/viewer
+
+joinedAt
+- Joining date
+
+active
+- Membership status
+
+
+Firestore:
+
+memberships
+
+membershipId
+
+{
+ userId,
+ villaId,
+ role,
+ joinedAt,
+ active
+}
+
+
+
+==================================================
+4. ROLE MODEL
+==================================================
+
+File:
+models/role.dart
+
+
+Available roles:
+
+owner
+admin
+accountant
+member
+viewer
+
+
+
+Role meaning:
+
+Owner:
+Full control.
+
+Admin:
+Manage members and operations.
+
+Accountant:
+Manage financial records.
+
+Member:
+Can create own expenses/payments.
+
+Viewer:
+Read-only access.
+
+
+
+==================================================
+5. PERMISSION MODEL
+==================================================
+
+File:
+models/permission.dart
+
+
+Purpose:
+
+Fine-grained authorization.
+
+
+Villa management:
+
+manageMembers
+manageRoles
+removeMembers
+editVillaSettings
+deleteVilla
+
+
+Expenses:
+
+createExpense
+editOwnExpense
+deleteOwnExpense
+approveExpense
+voidExpense
+
+
+Payments:
+
+recordPayment
+editOwnPayment
+
+
+Viewing:
+
+viewExpenses
+viewPayments
+viewBalance
+viewHistory
+exportLedger
+
+
+
+==================================================
+6. INVITATION MODEL
+==================================================
+
+File:
+models/invitation_model.dart
+
+
+Purpose:
+
+Controls villa joining.
+
+Preferred method:
+
+Invite Link
+
+Example:
+
+flatledger.app/invite/token123
+
+
+Benefits:
+
+- expiry support
+- revoke support
+- owner control
+- email restriction
+- one-time usage
+
+
+Fields:
+
+id
+- Invitation id
+
+villaId
+- Target villa
+
+createdBy
+- Person who generated invite
+
+token
+- Secure invite token
+
+invitedEmail
+- Optional email restriction
+
+status:
+
+pending
+accepted
+expired
+cancelled
+
+
+createdAt
+expiresAt
+
+
+
+Firestore:
+
+invitations
+
+invitationId
+
+{
+ villaId,
+ createdBy,
+ token,
+ invitedEmail,
+ status,
+ createdAt,
+ expiresAt
+}
+
+
+
+==================================================
+7. EXPENSE MODEL
+==================================================
+
+File:
+models/expense_model.dart
+
+
+Purpose:
+
+Main financial record.
+
+Example:
+
+Rahul paid ₹2000 groceries.
+
+
+Fields:
+
+id
+
+villaId
+
+title
+
+description
+
+amount
+
+paidBy
+- Person who paid money
+
+createdBy
+- Person who entered record
+
+createdAt
+
+voided
+- Never delete financial records
+
+
+
+Flow:
+
+Expense created
+
+        |
+
+Obligations generated
+
+        |
+
+Balance calculated
+
+
+
+==================================================
+8. OBLIGATION MODEL
+==================================================
+
+File:
+models/obligation_model.dart
+
+
+Purpose:
+
+Represents who owes whom.
+
+
+Example:
+
+Rahul paid ₹2000.
+
+5 members.
+
+Aman owes Rahul ₹400.
+
+
+
+Fields:
+
+id
+
+villaId
+
+expenseId
+
+fromUserId
+- Person who owes
+
+toUserId
+- Person who paid
+
+amount
+
+settled
+
+
+
+==================================================
+9. PAYMENT MODEL
+==================================================
+
+File:
+models/payment_model.dart
+
+
+Purpose:
+
+Actual settlement payment.
+
+
+Example:
+
+Aman pays Rahul ₹400.
+
+
+
+Fields:
+
+id
+
+villaId
+
+fromUserId
+
+toUserId
+
+amount
+
+createdAt
+
+
+
+==================================================
+10. BALANCE MODEL
+==================================================
+
+File:
+models/balance_model.dart
+
+
+Purpose:
+
+Calculated display model.
+
+NOT database truth.
+
+
+Calculation:
+
+Paid Amount
+-
+Owed Amount
+=
+Balance
+
+
+Example:
+
+Rahul:
+
+Paid:
+5000
+
+Owes:
+2000
+
+
+Balance:
+
++3000
+
+
+
+Fields:
+
+userId
+
+paidAmount
+
+owedAmount
+
+balance
+
+
+
+==================================================
+11. AUDIT MODEL
+==================================================
+
+File:
+models/audit_model.dart
+
+
+Purpose:
+
+Financial history tracking.
+
+
+Never delete records.
+
+Use:
+
+Create
+Update
+Void
+Payment
+
+
+
+AuditAction:
+
+create
+
+update
+
+voided
+
+payment
+
+
+
+Fields:
+
+id
+
+villaId
+
+userId
+
+entityId
+
+entityType
+
+action
+
+createdAt
+
+
+
+==================================================
+DATABASE RELATION SUMMARY
+==================================================
+
+
+users
+
+   |
+   |
+memberships
+
+   |
+   |
+villas
+
+
+villas
+
+   |
+   |
+expenses
+
+   |
+   |
+obligations
+
+   |
+   |
+payments
+
+
+All important actions:
+
+        |
+        |
+     audit_logs
+
+
+
+==================================================
+IMPORTANT RULES
+==================================================
+
+
+1.
+User does not store villa information.
+
+
+2.
+Role belongs to Membership.
+
+
+3.
+Never store final balance.
+
+
+4.
+Never delete expenses/payments.
+
+
+5.
+Use void + audit log.
+
+
+6.
+Every financial operation belongs to a villa.
+
+
+7.
+Every permission check requires:
+
+Role Permission
++
+Ownership Rule
++
+Audit Rule
